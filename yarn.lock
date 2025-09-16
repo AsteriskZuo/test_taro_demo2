@@ -16848,6 +16848,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"react-native-chat-sdk@npm:^1.11.2":
+  version: 1.11.2
+  resolution: "react-native-chat-sdk@npm:1.11.2"
+  peerDependencies:
+    react: "*"
+    react-native: "*"
+  checksum: 10c0/26983acb6486f045157febef44fc4e8d151fb9d23e49fae2f0bdf2a4a2ee60a00bde482bf6dd3a578fb9ff795d0cea41c8548ebcbb50ab3786b2650fe0f73cac
+  languageName: node
+  linkType: hard
+
 "react-native-codegen@npm:^0.0.7":
   version: 0.0.7
   resolution: "react-native-codegen@npm:0.0.7"
@@ -19489,6 +19499,7 @@ __metadata:
     react: "npm:^18.2.0"
     react-dom: "npm:^18.2.0"
     react-native: "npm:^0.73.1"
+    react-native-chat-sdk: "npm:^1.11.2"
     react-native-device-info: "npm:^14.0.4"
     react-native-gesture-handler: "npm:~2.14.0"
     react-native-image-zoom-viewer: "npm:^3.0.1"
